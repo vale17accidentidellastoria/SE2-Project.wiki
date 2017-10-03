@@ -1,0 +1,1 @@
+Benvenuto nel progetto di Ingegneria del Software 2! Scopo del progetto è creare un boot che aiuta le persone anziane a tenere attiva la mente divertendosi. Inoltre permette all'utente di fare una chiacchierata e di intrattenersi con qualche barzelletta o gioco.
