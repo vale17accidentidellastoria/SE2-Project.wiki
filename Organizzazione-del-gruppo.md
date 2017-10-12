@@ -3,6 +3,6 @@ In questa sezione potrete capire come il nostro team si è organizzato. Abbiamo 
 
 Potete trovare la **[Meeting Agenda](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Meeting-Agenda)** dove vengono schedulati i vari meetings del gruppo e in cui viene specificato di cosa si discuterà nell'incontro, luogo e data dell'incontro. 
 
-Alla pagina **Verbali** potete trovare cosa è stato deciso in ciascuna riunione e una lista di cosa deve fare ogni membro del gruppo per la successiva riunione.
+Alla pagina **[Verbali](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Verbali)** potete trovare cosa è stato deciso in ciascuna riunione e una lista di cosa deve fare ogni membro del gruppo per la successiva riunione.
 
-Inoltre alla pagina **Daily meetings** potrete trovare cosa ci siamo detti nel Scrum daily standup meeting.
+Inoltre alla pagina **[Daily meetings](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Daily-meetings)** potrete trovare cosa ci siamo detti nel Scrum daily standup meeting.
