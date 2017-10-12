@@ -1,0 +1,8 @@
+# Come si è organizzato il gruppo?
+In questa sezione potrete capire come il nostro team si è organizzato. Abbiamo deciso di seguire lo **Scrum development process**.
+
+Potete trovare la **Meeting Agenda** dove vengono schedulati i vari meetings del gruppo e in cui viene specificato di cosa si discuterà nell'incontro, luogo e data dell'incontro.
+
+Alla pagina **Verbali** potete trovare cosa è stato deciso in ciascuna riunione e una lista di cosa deve fare ogni membro del gruppo per la successiva riunione.
+
+Inoltre alla pagina **Daily meetings** potrete trovare cosa ci siamo detti nel Scrum daily standup meeting.
