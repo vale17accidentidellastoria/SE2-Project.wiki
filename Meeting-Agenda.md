@@ -35,5 +35,3 @@ Analisi della fattibilità delle applicazioni proposte dal professore
 **Where**: tavoloni povo 2
 
 **When:** 4 ottobre, h 11
-
-**For the next time:** cercare e provare vari tools che si ritengano inerenti con il progetto
