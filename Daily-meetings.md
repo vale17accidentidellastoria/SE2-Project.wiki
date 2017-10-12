@@ -1,7 +1,7 @@
 # Daily meetings
 
 ## #1
-**Quando: **
+**Quando:**
 **Cosa hai fatto:**
 * Claudio ->
 * Valentina ->
