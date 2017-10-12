@@ -11,8 +11,7 @@ Decisioni iniziali riguardanti le features e i processi decisionali
 * 14:10 - 14:20 -> decisione tool per presentazione
 * 14:20 - 15:00 -> decidere le features da inserire nella prima release
 * 15:00 - 15:20 -> decidere branching strategy
-* 15:20 - 15:30 -> decidere chi fa quale history
-* 15:30 - 16:00 -> dividersi chi implementerà quale feauture
+* 15:20 - 16:00 -> decidere chi fa quale history
 
 **Where**: tavoli povo 1, piano 1
 
