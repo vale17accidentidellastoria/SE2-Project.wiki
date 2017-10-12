@@ -1,5 +1,5 @@
 Benvenuto nel progetto di Ingegneria del Software 2! 
-Scopo del progetto è creare un boot che aiuta le persone anziane a tenere attiva la mente divertendosi. Inoltre permette all'utente di fare una chiacchierata e di intrattenersi con qualche barzelletta o gioco.
+Scopo del progetto è creare un ChatBot in grado di assistere un "carer" (familirìare, operatore sanitario, volontario, ...) nell'ambito di una "Reminiscence Therapy" che migliori il dialogo tra l'operatore e l'anziano attraverso contenuti multimediali e collegamenti alla sua vita passata e presente.
 
 Per vedere come il gruppo si è organizzato (meetings, chi fa cosa...) andare alla pagina **[Organizzazione del gruppo](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Organizzazione-del-gruppo)**.
 
