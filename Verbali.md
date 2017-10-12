@@ -1,6 +1,24 @@
 # Verbali
 Qui troverete le decisioni prese durante i meetings schedulati e una lista di to do per la prossima riunione.
 
+***
+## Meeting 2
+---
+* API.AI
+* Waffle
+* Heroku
+* node.js
+* react
+* express
+* bootstrap
+* MongoDB
+* h5p
+* youtube
+---
+Just in mind
+---
+
+
 
 ***
 
