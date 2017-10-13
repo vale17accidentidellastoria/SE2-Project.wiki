@@ -23,7 +23,7 @@ Creare un primo prototipo funzionante dell'applicazione
 1. Sprint demo: dicembre
 
 **Team**
-1. _Claudio_
-1. _Valentina_
-1. _Gianluca_
-1. _Elisa (scrum master)_
+1. _Claudio Zanella_
+1. _Valentina Sofia Pigato_
+1. _Gianluca Pessotto_
+1. _Elisa Sorrentino (scrum master)_
