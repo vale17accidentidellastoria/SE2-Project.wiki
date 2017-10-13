@@ -4,6 +4,7 @@ Qui troverete le decisioni prese durante i meetings schedulati e una lista di to
 ***
 ## Meeting 2
 ---
+Decisione dell'AI da utilizzare ed altri tools o piattaforme che uilizzeremo (work in progress):
 * API.AI
 * Waffle
 * Heroku
@@ -15,9 +16,33 @@ Qui troverete le decisioni prese durante i meetings schedulati e una lista di to
 * h5p
 * youtube
 ---
+Tool che utilizzeremo per la presentazione del progetto:
 Just in mind
 ---
+Decise le features da inserire nella prima release:
+* ChatBot
+* Almanacco
+* Onomastico
+* Santo del giorno
+* Albero genealogico 1.0
+* giochi (Sudoku, Memory)
+* canzoni, immagini, video
+* Accade oggi
+* Login
 
+Nella seconda release:
+* Albero genealogico 2.0
+* Calendario
+* Diario dell'utente
+* QR code per collegare sessioni
+
+---
+
+**Chi fa cosa**:
+Gianluca, Valentina e Elisa: storie
+Claudio: vedere per login
+Elisa: compilare verbale
+Tutti: studiare node, javascript, just in mind
 
 
 ***
