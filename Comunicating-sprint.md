@@ -4,17 +4,17 @@
 **Sprint goal:**
 Creare un primo prototipo funzionante dell'applicazione
 
-**Sprint backlog (estimates in parenthesis):**
-* Creazione del back-end di base [4]
-* Creazione del front-end [3]
-* Addestramento chatbot [2]
-* Interazione tra back-end e chatbot [6]
-* Interazione tra back-end e MongoDB [5]
-* Interazione tra front-end e back-end [7]
-* Login operatore [4]
-* Gestione della sessione [2]
-* Inserimento di contenuti multimediali [4]
-* Help e tutorial [1]
+**Sprint backlog:**
+* Creazione del back-end di base
+* Creazione del front-end
+* Addestramento chatbot
+* Interazione tra back-end e chatbot
+* Interazione tra back-end e MongoDB
+* Interazione tra front-end e back-end
+* Login operatore
+* Gestione della sessione
+* Inserimento di contenuti multimediali
+* Help e tutorial
 
 **Estimated velocity:** non conosciamo la maggior parte delle tecnologie utilizzate quindi non riusciamo a stimare realmente il tempo per ciascun backlog. Abbiamo quindi creato un ordine di difficoltà.
 
