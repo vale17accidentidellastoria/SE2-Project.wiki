@@ -13,8 +13,9 @@ Qui troverete le decisioni prese durante i meetings schedulati e una lista di to
 * aceptance strategy
 * tools
 * credit
-
-La riunione finisce dividendosi il lavoro: Gianluca e Elisa pensano ai testi mentre Valentina e Claudio pensano alla base con photoshop.
+* brenching strategy
+* **Chi fa cosa**
+La riunione finisce dividendosi il lavoro: Gianluca e Elisa pensano ai testi mentre Valentina e Claudio pensano alla base con photoshop per creare al presentazione.
 Bye Bye
 
 *****
