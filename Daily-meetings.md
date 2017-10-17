@@ -1,21 +1,18 @@
 # Daily meetings
 
-## #1
+## #1 (17/10)
 **Quando:**
 **Cosa hai fatto:**
-* Claudio ->
-* Valentina ->
-* Gianluca ->
-* Elisa ->
+* Claudio -> login google
+* Valentina -> storie
+* Gianluca -> storie
+* Elisa -> storie
 
 **Cosa farai:**
-* Claudio ->
-* Valentina ->
-* Gianluca ->
-* Elisa ->
+* Claudio -> immagini per presentazione
+* Valentina -> immagini per presentazione
+* Gianluca -> testo per presentazione
+* Elisa -> testo per presentazione
 
 **Problemi riscontrati:**
-* Claudio ->
-* Valentina ->
-* Gianluca ->
-* Elisa ->
+NaN
