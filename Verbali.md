@@ -2,6 +2,24 @@
 Qui troverete le decisioni prese durante i meetings schedulati e una lista di to do per la prossima riunione.
 
 ***
+## Meeting 3
+---
+* Login con Google ok
+* **Mokup**
+* 1: logo
+* 2: descrizione
+* 2 o 3 presentaziona visiva delle features 1 release
+* cosa mettiamo nella 2 release
+* aceptance strategy
+* tools
+* credit
+
+La riunione finisce dividendosi il lavoro: Gianluca e Elisa pensano ai testi mentre Valentina e Claudio pensano alla base con photoshop.
+Bye Bye
+
+*****
+
+***
 ## Meeting 2
 ---
 Decisione dell'AI da utilizzare ed altri tools o piattaforme che uilizzeremo (work in progress):
