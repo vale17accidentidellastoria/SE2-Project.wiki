@@ -7,7 +7,6 @@ Per vedere come il gruppo si è organizzato (meetings, chi fa cosa...) andare al
   
 Per sapere come abbiamo deciso di organizzare le release e i componenti del team vai alla pagina **[Comunicating sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Comunicating-sprint)**
 
-[Presentazione](https://github.com/vale17accidentidellastoria/SE2-Project/blob/master/Kioku_mockup.pdf)
+[Presentazione](goo.gl/KBRvxE)
 
 [Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project)
-
