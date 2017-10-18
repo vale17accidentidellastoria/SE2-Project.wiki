@@ -9,3 +9,5 @@ Per sapere come abbiamo deciso di organizzare le release e i componenti del team
 
 [Presentazione](https://github.com/vale17accidentidellastoria/SE2-Project/blob/master/Kioku_mockup.pdf)
 
+[Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project)
+
