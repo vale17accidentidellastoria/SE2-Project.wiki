@@ -5,4 +5,4 @@ Scopo del progetto è la creazione di **Kioku** (_dal giapponese_ 記憶: "memor
   
 Per vedere come il gruppo si è organizzato (meetings, chi fa cosa...) andare alla pagina **[Organizzazione del gruppo](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Organizzazione-del-gruppo)**.
   
-Per sapere come abbiamo deciso di organizzare le release e i componenti del team vai alla pagina **[Comunicating sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Comunicating-sprint)**
+Per sapere come abbiamo deciso di organizzare le release e i componenti del team vai alla pagina **[Comunicating sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Comunicating-sprint)**https://github.com/vale17accidentidellastoria/SE2-Project/blob/master/Kioku_mockup.pdf
