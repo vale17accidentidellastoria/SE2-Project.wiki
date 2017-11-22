@@ -6,3 +6,9 @@ Potete trovare la **[Meeting Agenda](https://github.com/vale17accidentidellastor
 Alla pagina **[Verbali](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Verbali)** potete trovare cosa è stato deciso in ciascuna riunione e una lista di cosa deve fare ogni membro del gruppo per la successiva riunione.
 
 Inoltre alla pagina **[Daily meetings](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Daily-meetings)** potrete trovare cosa ci siamo detti nel Scrum daily standup meeting.
+
+**Membri del gruppo:**
+* Valentina Pigato: _front-end_
+* Gianluca Pessotto: _database_
+* Elisa Sorrentino: _scrum master e addestramento Chatbot_
+* Claudio Zanella: _back-end_
