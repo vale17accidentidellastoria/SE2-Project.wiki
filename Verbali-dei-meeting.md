@@ -1,5 +1,21 @@
-# Verbali
+# Verbali dei meeting
 Qui troverete le decisioni prese durante i meetings schedulati e una lista di to do per la prossima riunione.
+
+***
+## Meeting 5
+---
+* deciso di provare ad usare la planning poker
+* decisi i pesi delle issue (vedi [Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project))
+
+*****
+
+***
+## Meeting 4
+---
+* decisa divisione del lavoro (vedere [Organizzazione del gruppo](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Organizzazione-del-gruppo))
+* splittato gli issue su waffle come richiesto dal professore (vedi [Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project))
+
+*****
 
 ***
 ## Meeting 3
