@@ -1,4 +1,3 @@
-# Verbali dei meeting
 Qui troverete le decisioni prese durante i meetings schedulati e una lista di to do per la prossima riunione.
 
 ***
