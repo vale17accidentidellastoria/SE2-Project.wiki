@@ -1,12 +1,16 @@
 Benvenuto nel progetto di Ingegneria del Software 2! 
 ![logo](https://github.com/vale17accidentidellastoria/SE2-Project/blob/master/kioku(1).png) 
 
-Scopo del progetto è la creazione di **Kioku** (_dal giapponese_ 記憶: "memoria") un ChatBot in grado di assistere un "carer" (familiare, operatore sanitario, volontario, ...) nell'ambito di una "Reminiscence Therapy" che migliori il dialogo tra l'operatore e l'anziano attraverso contenuti multimediali e collegamenti alla sua vita passata e presente.
+Scopo del progetto è la creazione di **Kioku** (_dal giapponese_ 記憶: "memoria") un ChatBot in grado di assistere un "carer" (familiare, operatore sanitario, volontario, ...) nell'ambito di una "Reminiscence Therapy" che migliori il dialogo tra l'operatore e l'anziano anche attraverso contenuti multimediali. Il Chatbot permette anche a chi non è esperto in questo campo di metere in pratica la terapia suggerendo argomenti di conversazione e dando un supporto alla fruizione dei contenuti da parte dell'anziano.
   
-Per vedere come il gruppo si è organizzato (meetings, chi fa cosa...) andare alla pagina **[Organizzazione del gruppo](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Organizzazione-del-gruppo)**.
+Per vedere come il gruppo si è organizzato (meetings, chi fa cosa...) vai alla pagina **[Organizzazione del gruppo](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Organizzazione-del-gruppo)**.
+
+Per sapere che tools abbiamo deciso di usare vai alla pagina **[API e tools] ()**.
+
+Per sapere l'acceptance strategy che abbiamo utilizzato vai alla pagina **[Acceptance strategy]()**.
   
-Per sapere come abbiamo deciso di organizzare le release e i componenti del team vai alla pagina **[Comunicating sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Comunicating-sprint)**
+Per sapere come abbiamo deciso di organizzare le release (branching strategy...) e i componenti del team vai alla pagina **[Comunicating sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Comunicating-sprint)**
 
-[Presentazione](https://drive.google.com/open?id=0B55WfHWINILoUVZleTdPcmNpVUk)
+[Prima presentazione in PDF](https://drive.google.com/open?id=0B55WfHWINILoUVZleTdPcmNpVUk)
 
-[Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project)
+Link alla pagina [Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project) in cui trovi le issue.
