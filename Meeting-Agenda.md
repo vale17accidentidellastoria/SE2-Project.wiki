@@ -1,4 +1,3 @@
-# Meeting Agenda
 Gli orari dei meeting sono schedulati pensando anche alle pause, non sono scritte ma viene contata una pausa di 10 min ogni ora
 
 ## Meeting 1
