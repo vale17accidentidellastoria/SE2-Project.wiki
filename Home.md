@@ -5,7 +5,7 @@ Scopo del progetto è la creazione di **Kioku** (_dal giapponese_ 記憶: "memor
   
 Per vedere come il gruppo si è organizzato (meetings, chi fa cosa...) vai alla pagina **[Organizzazione del gruppo](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Organizzazione-del-gruppo)**.
 
-Per sapere che tools abbiamo deciso di usare vai alla pagina **[API e tools] ()**.
+Per sapere che tools abbiamo deciso di usare vai alla pagina **[API e tools]()**.
 
 Per sapere l'acceptance strategy che abbiamo utilizzato vai alla pagina **[Acceptance strategy]()**.
   
