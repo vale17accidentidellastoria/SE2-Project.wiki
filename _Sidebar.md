@@ -1,9 +1,9 @@
 **Kioku wiki:**
-* Home
-* Organizzazione del gruppo
-  * Meeting agenda
-  * Verbali
-  * Daily meetings
+* [Home](https://github.com/vale17accidentidellastoria/SE2-Project/wiki)
+* [Organizzazione del gruppo](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Organizzazione-del-gruppo)
+  * [Meeting agenda](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Meeting-Agenda)
+  * [Verbali](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Verbali)
+  * [Daily meetings](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Daily-meetings)
 * API e tools
 * Acceptance strategy
-* Sprint
+* [Sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Sprint)
