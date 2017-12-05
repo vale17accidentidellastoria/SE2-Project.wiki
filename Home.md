@@ -9,7 +9,7 @@ Per sapere che tools abbiamo deciso di usare vai alla pagina **[API e tools] ()*
 
 Per sapere l'acceptance strategy che abbiamo utilizzato vai alla pagina **[Acceptance strategy]()**.
   
-Per sapere come abbiamo deciso di organizzare le release (branching strategy...) e i componenti del team vai alla pagina **[Comunicating sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Comunicating-sprint)**
+Per sapere come abbiamo deciso di organizzare le release e chi sono i componenti del team vai alla pagina **[Sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Comunicating-sprint)**
 
 [Prima presentazione in PDF](https://drive.google.com/open?id=0B55WfHWINILoUVZleTdPcmNpVUk)
 
