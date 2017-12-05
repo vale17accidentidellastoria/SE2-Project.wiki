@@ -6,4 +6,5 @@
   * [Daily meetings](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Daily-meetings)
 * [API e tools](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/API-e-tools)
 * [Acceptance strategy](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Acceptance-strategy)
+* [Branching strategy](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Branching-strategy)
 * [Sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Sprint)
