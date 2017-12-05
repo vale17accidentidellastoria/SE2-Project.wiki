@@ -5,5 +5,5 @@
   * [Verbali](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Verbali)
   * [Daily meetings](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Daily-meetings)
 * API e tools
-* Acceptance strategy
+* [Acceptance strategy](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Acceptance-strategy)
 * [Sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Sprint)
