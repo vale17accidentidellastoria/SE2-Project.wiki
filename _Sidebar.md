@@ -1,4 +1,4 @@
-**Kioku wiki**
+**Kioku wiki:**
 * Home
 * Organizzazione del gruppo
   * Meeting agenda
