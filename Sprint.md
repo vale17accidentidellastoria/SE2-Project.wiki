@@ -27,6 +27,9 @@ Creare un primo prototipo funzionante dell'applicazione
 1. _Elisa Sorrentino (scrum master)_
 
 
+***
+
+
 ## Mallocs team, sprint 2
 **Sprint goal:**
 Creare un secondo prototipo funzionante
@@ -50,4 +53,9 @@ Creare un secondo prototipo funzionante
 1. Sprint period: da dicembre a febbraio
 1. Sprint demo: febbraio
 
- 
+
+**Team**
+1. _Claudio Zanella_
+1. _Valentina Sofia Pigato_
+1. _Gianluca Pessotto_
+1. _Elisa Sorrentino (scrum master)_
