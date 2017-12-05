@@ -46,6 +46,7 @@ Creare un secondo prototipo funzionante
 * Implementare gestione di sessione sul secondo dispositivo con QR code
 * Migliorare l'albero genealogico con una grafica
 * Implementare almanacco
+* Migliorare l'inizio
 
 **Estimated velocity:** nella pagina [Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project) abbiamo pesato ogni issue.
 
