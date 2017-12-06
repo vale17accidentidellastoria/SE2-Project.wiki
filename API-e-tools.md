@@ -4,7 +4,7 @@ I tools che abbiamo principalmente utilizzato sono:
 * Dialogflow -> addestramento del chatbot
 * Google login -> effettuare il login
 * Heroku -> come server
-* Yutube -> ottenere video
-* Waffle -> gestire gli issues
+* Youtube -> richiedere video
+* Waffle -> gestire le issues
 * Git -> gestione e controllo della versione
 * MongoDB -> database
