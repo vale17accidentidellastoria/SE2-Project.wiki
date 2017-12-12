@@ -5,12 +5,16 @@ Scopo del progetto è la creazione di **Kioku** (_dal giapponese_ 記憶: "memor
   
 Per vedere come il gruppo si è organizzato (meetings, chi fa cosa...) vai alla pagina **[Organizzazione del gruppo](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Organizzazione-del-gruppo)**.
 
-Per sapere che tools abbiamo deciso di usare vai alla pagina **[API e tools]()**.
+Per sapere che tools abbiamo deciso di usare vai alla pagina **[API e tools](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/API-e-tools)**.
 
-Per conoscere l'acceptance strategy che abbiamo utilizzato vai alla pagina **[Acceptance strategy]()**.
+Per conoscere l'acceptance strategy che abbiamo utilizzato vai alla pagina **[Acceptance strategy](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Acceptance-strategy)**.
   
 Per capire come abbiamo deciso di organizzare le release e chi sono i componenti del team vai alla pagina **[Sprint](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Comunicating-sprint)**
 
+Per sapere che tipologia di branching strategy abbiamo utilizzato vai alla pagina **[Branching strategy](https://github.com/vale17accidentidellastoria/SE2-Project/wiki/Branching-strategy)**
+
 [Prima presentazione in PDF](https://drive.google.com/open?id=0B55WfHWINILoUVZleTdPcmNpVUk)
 
-Link alla pagina [Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project) in cui trovi le issue.
+Link alla pagina **[Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project)** in cui trovi le issue.
+Link alla documentazione su **[Apiary](https://kiokuchatbotapp.docs.apiary.io/#)**
+Link alla versione online su **[Heroku](https://kiokuchatbot.herokuapp.com/)**
