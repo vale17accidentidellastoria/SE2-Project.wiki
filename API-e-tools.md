@@ -1,4 +1,4 @@
-![lista tools](https://github.com/vale17accidentidellastoria/SE2-Project/blob/master/photo5852779847707896961.jpg)
+![lista tools](https://github.com/vale17accidentidellastoria/SE2-Project/blob/master/schema_v1.jpg)
 
 I tools che abbiamo principalmente utilizzato sono:
 * Dialogflow -> addestramento del chatbot
