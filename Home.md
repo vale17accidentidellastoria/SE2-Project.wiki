@@ -15,6 +15,6 @@ Per sapere che tipologia di branching strategy abbiamo utilizzato vai alla pagin
 
 [Prima presentazione in PDF](https://drive.google.com/open?id=0B55WfHWINILoUVZleTdPcmNpVUk)
 
-Link alla pagina **[Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project)** in cui trovi le issue.
-Link alla documentazione su **[Apiary](https://kiokuchatbotapp.docs.apiary.io/#)**
+Link alla pagina **[Waffle](https://waffle.io/vale17accidentidellastoria/SE2-Project)** in cui trovi le issue.<br/>
+Link alla documentazione su **[Apiary](https://kiokuchatbotapp.docs.apiary.io/#)**<br/>
 Link alla versione online su **[Heroku](https://kiokuchatbot.herokuapp.com/)**
